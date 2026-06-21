@@ -1,0 +1,6 @@
+{
+  "name": "wm2026-football-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sicherer Proxy-Server zwischen dem WM 2026 Predictor Artifact und API-Football"
+}
